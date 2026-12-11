@@ -1,0 +1,5 @@
+$kind: http-request
+name: New Request
+url: http://127.0.0.1:8000/api/productos
+method: POST
+order: 2000

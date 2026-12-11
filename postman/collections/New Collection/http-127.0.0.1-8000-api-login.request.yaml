@@ -1,0 +1,31 @@
+$kind: http-request
+name: http://127.0.0.1:8000/api/login
+description: ""
+url: http://127.0.0.1:8000/api/login?accept=application/json&Content-Type=application/json
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: application/json
+queryParams:
+  - key: accept
+    value: application/json
+    disabled: false
+    description: ""
+  - key: Content-Type
+    value: application/json
+    disabled: false
+    description: ""
+body:
+  type: json
+  content: "{\r
+
+    \  \"email\": \"camilo@adso.com\",\r
+
+    \  \"password\": \"12345678\"\r
+
+    }\r\n"
+auth:
+  type: bearer
+  credentials:
+    token: "12345678"
+order: 4000

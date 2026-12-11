@@ -1,0 +1,33 @@
+$kind: http-request
+description: ""
+url: http://127.0.0.1:8000/api/productos
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \  \"nombre\": \"Detergente Multiusos 1L\",\r
+
+    \  \"sku\": \"DET-001\",\r
+
+    \  \"precio_cop\": 8500,\r
+
+    \  \"stock\": 25,\r
+
+    \  \"activo\": true\r
+
+    }\r
+
+    \r
+
+    {\r
+
+    \  \"email\": \"camilo@adso.com\",\r
+
+    \  \"password\": \"12345678\"\r
+
+    }"
+order: 3000
