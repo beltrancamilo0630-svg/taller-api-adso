@@ -1,3 +1,4 @@
+
 # Taller API REST & Seguridad en Laravel (ADSO - Ficha 3478025)
 
 **Aprendiz:** Juan Camilo Hurtado Beltrán  
@@ -20,3 +21,6 @@ Aplicación web y API REST desarrollada en Laravel que integra:
    git clone [https://github.com/beltrancamilo0630-svg/taller-api-adso.git](https://github.com/beltrancamilo0630-svg/taller-api-adso.git)
    cd taller-api-adso
    composer install
+=======
+# taller-api-adso
+>>>>>>> 34f72f3cd500c8a6be9b91a2872ae79f40f7ed52
